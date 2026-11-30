@@ -4,7 +4,7 @@ A free, self-updating hub for professionals working on **multi-tenant SaaS, clou
 Research and code lists refresh every day from arXiv and GitHub. Learning resources are hand-picked and free.
 
 <!-- STAMP:START -->
-_Last refreshed: 2026-11-29 04:29 UTC_
+_Last refreshed: 2026-11-30 04:32 UTC_
 <!-- STAMP:END -->
 
 ## Contents
@@ -21,14 +21,14 @@ Newest papers on arXiv for this topic, newest first.
 <!-- ARXIV:START -->
 | Date | Paper | Authors |
 |---|---|---|
+| 2026-11-26 | [Contextual stochastic optimization using learned feature representations](https://arxiv.org/abs/2611.36592) | Ricardo Otero et al. |
+| 2026-11-26 | [CEFIRA: Modular Correlation-Aware Ensemble for VNF Performance Forecasting in Computing Continuum](https://arxiv.org/abs/2611.36441) | Milad Rafiee et al. |
+| 2026-11-26 | [Context-Aware Trust Management for Autonomous Networks: A Modular Framework toward 6G](https://arxiv.org/abs/2611.36221) | Daniel Cho et al. |
+| 2026-11-26 | [ScatSPADE: Scattering-Aware Spatially-Adaptive Normalization for Optical-to-SAR Image Translation](https://arxiv.org/abs/2611.35692) | Zhenghao Zhang et al. |
 | 2026-11-25 | [Cache Replacement in Direct-Access Cloud OLAP-An Experimental Comparison and Practical Guidance](https://arxiv.org/abs/2611.33977) | Taejun Yoon et al. |
 | 2026-11-24 | [Brand Recall and Category Accuracy in Language Models: An Audit of 1,000 B2B SaaS Brands](https://arxiv.org/abs/2611.33322) | Ben Moore |
 | 2026-11-24 | [Toward Database-Native Genomics: A Vision for Declarative Genomic Analysis](https://arxiv.org/abs/2611.31893) | Dhruv Aron et al. |
 | 2026-11-23 | [SignalCount: Approximate Counts with Structured and Semantic Predicates in Seconds](https://arxiv.org/abs/2611.30779) | Matteo Agius-D'Arrigo et al. |
-| 2026-11-22 | [SatMend: LLM Agents for Automated Software Repair in Satellite Constellations with Intermittent Ground Contact](https://arxiv.org/abs/2611.29227) | Pengcheng Luo et al. |
-| 2026-11-18 | [Geometry, Local Minimax Risk, and the Limits of Sample Average Approximation in Linear Stochastic Optimization](https://arxiv.org/abs/2611.25007) | Hanbo Yang et al. |
-| 2026-11-18 | [ScaleBench: An Extensible and Reproducible Experimental Platform for Kubernetes Autoscaling Research](https://arxiv.org/abs/2611.24398) | Ze Wang et al. |
-| 2026-11-18 | [Rented Oscillations: Multi-Tenant Data Center Workload Synchronization Attacks and Mitigation](https://arxiv.org/abs/2611.23666) | Zaint A. Alexakis et al. |
 <!-- ARXIV:END -->
 
 ## 🚀 Projects (official and flagship)
@@ -37,11 +37,11 @@ Most-starred GitHub repositories updated in the last 12 months.
 <!-- PROJ:START -->
 | Repository | What it is | Language | Stars | Last update |
 |---|---|---|---|---|
-| [kriasoft/react-starter-kit](https://github.com/kriasoft/react-starter-kit) | Modern React starter kit with Bun, TypeScript, Tailwind CSS, tRPC, Stripe, and Cloudflare Workers. Production-ready monorepo for building fa | TypeScript | 23,729 | 2026-11-09 |
-| [wasp-lang/open-saas](https://github.com/wasp-lang/open-saas) | A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma). Full-featured: Auth (email, google, github, slack, MS), Email sending, Backg | MDX | 16,502 | 2026-11-25 |
-| [nextjs/saas-starter](https://github.com/nextjs/saas-starter) | Get started quickly with Next.js, Postgres, Stripe, and shadcn/ui. | TypeScript | 16,279 | 2025-12-11 |
-| [ixartz/SaaS-Boilerplate](https://github.com/ixartz/SaaS-Boilerplate) | 🚀🎉📚 SaaS Boilerplate built with Next.js + Tailwind CSS + Shadcn UI + TypeScript. ⚡️ Full-stack React application with Auth, Multi-tenancy, R | TypeScript | 7,497 | 2026-11-27 |
-| [thedevdojo/wave](https://github.com/thedevdojo/wave) | Wave - The Software as a Service Starter Kit, designed to help you build the SAAS of your dreams 🚀 💰 | PHP | 6,545 | 2026-11-17 |
+| [kriasoft/react-starter-kit](https://github.com/kriasoft/react-starter-kit) | Modern React starter kit with Bun, TypeScript, Tailwind CSS, tRPC, Stripe, and Cloudflare Workers. Production-ready monorepo for building fa | TypeScript | 23,728 | 2026-11-09 |
+| [wasp-lang/open-saas](https://github.com/wasp-lang/open-saas) | A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma). Full-featured: Auth (email, google, github, slack, MS), Email sending, Backg | MDX | 16,510 | 2026-11-25 |
+| [nextjs/saas-starter](https://github.com/nextjs/saas-starter) | Get started quickly with Next.js, Postgres, Stripe, and shadcn/ui. | TypeScript | 16,282 | 2025-12-11 |
+| [ixartz/SaaS-Boilerplate](https://github.com/ixartz/SaaS-Boilerplate) | 🚀🎉📚 SaaS Boilerplate built with Next.js + Tailwind CSS + Shadcn UI + TypeScript. ⚡️ Full-stack React application with Auth, Multi-tenancy, R | TypeScript | 7,498 | 2026-11-27 |
+| [thedevdojo/wave](https://github.com/thedevdojo/wave) | Wave - The Software as a Service Starter Kit, designed to help you build the SAAS of your dreams 🚀 💰 | PHP | 6,545 | 2026-11-30 |
 | [boxyhq/saas-starter-kit](https://github.com/boxyhq/saas-starter-kit) | 🔥 Enterprise SaaS Starter Kit - Kickstart your enterprise app development with the Next.js SaaS boilerplate 🚀 | TypeScript | 4,973 | 2026-07-20 |
 <!-- PROJ:END -->
 
@@ -51,10 +51,10 @@ Most-starred GitHub repositories updated in the last 12 months.
 <!-- CODE:START -->
 | Repository | What it is | Language | Stars | Last update |
 |---|---|---|---|---|
-| [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows | Python | 80,535 | 2026-09-18 |
-| [wasp-lang/open-saas](https://github.com/wasp-lang/open-saas) | A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma). Full-featured: Auth (email, google, github, slack, MS), Email sending, Backg | MDX | 16,502 | 2026-11-25 |
-| [OpenByteInc/QuantDinger](https://github.com/OpenByteInc/QuantDinger) | The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, p | Python | 14,066 | 2026-11-29 |
-| [jeremylongshore/tons-of-skills-marketplace](https://github.com/jeremylongshore/tons-of-skills-marketplace) | Model-agnostic agent-skills platform with a harness-free canonical layer, verified adapters, and the ccpi package manager. Explore at tonsof | Python | 2,956 | 2026-11-28 |
+| [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows | Python | 80,639 | 2026-09-18 |
+| [wasp-lang/open-saas](https://github.com/wasp-lang/open-saas) | A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma). Full-featured: Auth (email, google, github, slack, MS), Email sending, Backg | MDX | 16,510 | 2026-11-25 |
+| [OpenByteInc/QuantDinger](https://github.com/OpenByteInc/QuantDinger) | The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, p | Python | 14,090 | 2026-11-29 |
+| [jeremylongshore/tons-of-skills-marketplace](https://github.com/jeremylongshore/tons-of-skills-marketplace) | Model-agnostic agent-skills platform with a harness-free canonical layer, verified adapters, and the ccpi package manager. Explore at tonsof | Python | 2,957 | 2026-11-29 |
 | [juicycleff/ultimate-backend](https://github.com/juicycleff/ultimate-backend) | Multi tenant SaaS starter kit with cqrs graphql microservice architecture, apollo federation, event source and authentication | TypeScript | 2,908 | 2026-02-16 |
 | [tenancy/multi-tenant](https://github.com/tenancy/multi-tenant) | Run multiple websites using the same Laravel installation while keeping tenant specific data separated for fully independent multi-domain se | PHP | 2,598 | 2026-05-30 |
 <!-- CODE:END -->
@@ -65,12 +65,12 @@ Most-starred GitHub repositories updated in the last 12 months.
 <!-- COMM:START -->
 | Repository | What it is | Language | Stars | Last update |
 |---|---|---|---|---|
-| [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows | Python | 80,535 | 2026-09-18 |
-| [YunaiV/ruoyi-vue-pro](https://github.com/YunaiV/ruoyi-vue-pro) | 🔥 官方推荐 🔥 RuoYi-Vue 全新 Pro 版本，优化重构所有功能。基于 Spring Boot + MyBatis Plus + Vue & Element 实现的后台管理系统 + 微信小程序，支持 RBAC 动态权限、数据权限、SaaS 多租户、Flowable 工作 | Java | 40,689 | 2026-11-27 |
-| [Dujltqzv/Some-Many-Books](https://github.com/Dujltqzv/Some-Many-Books) | 个人收藏书籍列表 PDF下载 百度云 电子书下载 ==礠緢舝揽躋瑥玮獺捈遍縤湑玤怃顷橲誕鞀覄琤镾忺鬵齶陛飙驨庤憗诡熇荝蹿巾鴡饌斄碀遯遠傪囷詊偍澐匁庾曾戢悒猄迵徬摵宬甂孺郳糣螨吮覘綔氊豀纴嫤惗跚銸莻箤惉輘芴蛣謙蘲脐冇穖謥貛璕掸災廟釨儼滘茧懦蝾谘睃玿鱪飄雓棽歗闸譐争癒搉谠栝陶林焉 |  | 26,675 | 2026-06-18 |
-| [wasp-lang/open-saas](https://github.com/wasp-lang/open-saas) | A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma). Full-featured: Auth (email, google, github, slack, MS), Email sending, Backg | MDX | 16,502 | 2026-11-25 |
-| [logto-io/logto](https://github.com/logto-io/logto) | 🧑‍🚀 Authentication and authorization infrastructure for SaaS and AI apps, built on OIDC and OAuth 2.1 with multi-tenancy, SSO, and RBAC. | TypeScript | 15,003 | 2026-11-28 |
-| [OpenByteInc/QuantDinger](https://github.com/OpenByteInc/QuantDinger) | The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, p | Python | 14,066 | 2026-11-29 |
+| [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows | Python | 80,639 | 2026-09-18 |
+| [YunaiV/ruoyi-vue-pro](https://github.com/YunaiV/ruoyi-vue-pro) | 🔥 官方推荐 🔥 RuoYi-Vue 全新 Pro 版本，优化重构所有功能。基于 Spring Boot + MyBatis Plus + Vue & Element 实现的后台管理系统 + 微信小程序，支持 RBAC 动态权限、数据权限、SaaS 多租户、Flowable 工作 | Java | 40,704 | 2026-11-29 |
+| [Dujltqzv/Some-Many-Books](https://github.com/Dujltqzv/Some-Many-Books) | 个人收藏书籍列表 PDF下载 百度云 电子书下载 ==礠緢舝揽躋瑥玮獺捈遍縤湑玤怃顷橲誕鞀覄琤镾忺鬵齶陛飙驨庤憗诡熇荝蹿巾鴡饌斄碀遯遠傪囷詊偍澐匁庾曾戢悒猄迵徬摵宬甂孺郳糣螨吮覘綔氊豀纴嫤惗跚銸莻箤惉輘芴蛣謙蘲脐冇穖謥貛璕掸災廟釨儼滘茧懦蝾谘睃玿鱪飄雓棽歗闸譐争癒搉谠栝陶林焉 |  | 26,718 | 2026-06-18 |
+| [wasp-lang/open-saas](https://github.com/wasp-lang/open-saas) | A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma). Full-featured: Auth (email, google, github, slack, MS), Email sending, Backg | MDX | 16,510 | 2026-11-25 |
+| [logto-io/logto](https://github.com/logto-io/logto) | 🧑‍🚀 Authentication and authorization infrastructure for SaaS and AI apps, built on OIDC and OAuth 2.1 with multi-tenancy, SSO, and RBAC. | TypeScript | 15,007 | 2026-11-30 |
+| [OpenByteInc/QuantDinger](https://github.com/OpenByteInc/QuantDinger) | The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, p | Python | 14,090 | 2026-11-29 |
 <!-- COMM:END -->
 
 ## 📚 Free learning resources
